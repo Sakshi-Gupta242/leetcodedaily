@@ -1,14 +1,20 @@
 class Solution {
 public:
-    int climbStairs(int n) {
-        if(n<= 2) return n;
-        int prev1 = 1;
-        int prev = 2;
-        for(int i =3;i<= n;i++){
-        int curr = prev1 + prev;
-        prev1 = prev;
-        prev = curr;
+    int solve(int n,vector<int>&dp){
+
+        if(n==1) return 1;
+        if(n==2) return 2;
+
+        //check if ans is already calculated
+        if(dp[n] != -1){
+            return dp[n];
         }
-          return prev;
+        //calculate and store answer
+        dp[n]= solve(n-1,dp)+solve(n-2,dp);
+        return dp[n];
+    }
+    int climbStairs(int n) {
+        vector<int> dp(n+1,-1);
+        return solve (n,dp);        
     }
 };
