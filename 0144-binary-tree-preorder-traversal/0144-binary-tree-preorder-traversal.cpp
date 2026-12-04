@@ -9,28 +9,19 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
- // preorder root->left->right
 class Solution {
 public:
-    void preorder(TreeNode*node,vector<int>& ans){
-        //if node doesnot exist
-        if(node == nullptr)
+       void solve (TreeNode*root,vector<int>&ans){
+        if(root == NULL)
         return;
-    
-    //Root ko ans me daalo
-    ans.push_back(node->val);
-    //left subtree par jao
-    preorder(node->left,ans);
-    //right subtree par jao
-    preorder(node->right,ans);
-    }
-    vector<int> preorderTraversal(TreeNode* root) {
-        //ans store karne ke liye
-        vector<int>ans;
 
-        //root se traversal start
-        preorder(root,ans);
-
-        return ans;      
+        ans.push_back(root->val);//root
+        solve(root->left,ans);//left
+        solve(root->right,ans);//right
     }
+        vector<int> preorderTraversal(TreeNode* root) {
+            vector<int>ans;
+            solve(root,ans);
+            return ans;
+        }
 };
