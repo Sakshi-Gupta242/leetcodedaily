@@ -1,16 +1,17 @@
 class Solution {
 public:
-    int reverse(int x) {
-       
-       int ans = 0,rem;
-       while(x!=0)
-       {
-        rem = x%10;
-        x/=10;
-        if(ans>INT_MAX/10||ans<INT_MIN/10)
-        return 0;
-        ans = ans*10 +rem;
-       }
-       return ans;
+    int reverse(int n) {
+        int revNum =0;
+
+        while(n != 0){
+            int ld = n%10;
+
+            if(revNum> INT_MAX /10||revNum <INT_MIN /10){
+                return 0;
+            }
+            revNum = (revNum*10)+ld;
+            n= n/10;
+        }
+        return revNum;      
     }
 };
