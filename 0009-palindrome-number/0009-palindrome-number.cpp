@@ -1,21 +1,20 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-       if(x<0)
-       return 0;
-       int num=x,rem,ans=0;
+        if(x<0)
+         return false;
 
-       while(num)
-       {
-        rem = num%10;
-        num/=10;
-        if(ans>INT_MAX/10)
-        return 0;
-        ans= ans*10+rem;
-       };
-      if(ans==x)
-      return 1;
-      else
-      return 0;
+         int num = x,rem,ans =0;
+
+         while(num){
+            rem = num% 10;
+
+            if(ans>INT_MAX /10 ||(ans == INT_MAX /10 && rem>7)){
+                return false;
+            }
+            ans = ans*10 + rem;
+              num/= 10;
+         }
+         return ans == x;     
     }
 };
