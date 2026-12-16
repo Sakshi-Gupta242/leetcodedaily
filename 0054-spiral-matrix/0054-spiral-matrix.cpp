@@ -1,41 +1,35 @@
 class Solution {
 public:
-    vector<int> spiralOrder(vector<vector<int>>& matrix) {
+    vector<int> spiralOrder(vector<vector<int>>& mat) {
+        int m = mat.size(),n = mat[0].size();
+        int srow = 0,scol =0,erow = m-1, ecol = n-1;
         vector<int> ans;
-        int row = matrix.size(),col= matrix[0].size();
-        int top = 0,bottom = row-1,left =0,right = col-1;
 
-        while(left<= right && top<= bottom)
-           {
-            //print top
-            for(int j = left;j<= right;j++){
-            ans.push_back(matrix[top][j]);
-           }
-            top++;
-
-            //print right
-            for(int i = top;i<=bottom;i++){
-                ans.push_back(matrix[i][right]);
+        while(srow <=erow &&scol <=ecol){
+            //top
+            for(int j = scol;j<=ecol;j++){
+                ans.push_back(mat[srow][j]);
             }
-                right--;
-
-                //print bottom
-                if(top<=bottom){
-
-                for(int j = right;j>=left;j--){
-                    ans.push_back(matrix[bottom][j]);
-                }
-                    bottom--;
+            //right
+            for(int i = srow+1;i<= erow;i++){
+                ans.push_back(mat[i][ecol]);
+            }
+                //bottom
+                for(int j = ecol-1;j>=scol;j--){
+                    if(srow == erow){
+                        break;
                     }
-
-                    //print left
-                    if(left<=right){
-                    for(int i =bottom;i>= top;i--){
-                    ans.push_back(matrix[i][left]);
+                    ans.push_back(mat[erow][j]);
                 }
-                    left++;
+                //left
+                for(int i = erow-1;i>=srow+1;i--){
+                    if(scol == ecol){
+                        break;
+                    }
+                    ans.push_back(mat[i][scol]);
                 }
+                srow++;erow--;scol++;ecol--;
             }
-        return ans;
-    }
-};
+            return ans;
+        }
+    };
