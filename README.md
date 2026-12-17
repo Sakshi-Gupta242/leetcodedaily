@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0078-subsets) |
@@ -418,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0013-roman-to-integer) |
+| [0073-set-matrix-zeroes](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0073-set-matrix-zeroes) |
 | [0133-clone-graph](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0160-intersection-of-two-linked-lists) |
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0733-flood-fill) |
