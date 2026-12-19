@@ -1,19 +1,33 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
+        //find the size of array 
         int n = nums.size();
-        int low = 0,mid = 0, high = n-1;
 
-        while(mid<= high){
-            if(nums[mid]== 0) {
+        //initialize 3 ptrs
+        int low =0,mid =0,high = n-1;
+
+        //traverse the array
+        while(mid <= high){
+            //if current element is 0
+            if(nums[mid] == 0){
+
+                //move 0 to the left side
                 swap(nums[low],nums[mid]);
-                mid++;low++;
-            } else if(nums[mid] == 1){
-                mid ++;
-            } else {
-               swap(nums[high],nums[mid]);
-               high--;
+
+                low++;
+                mid++;
             }
-        }
+            //if(current element is 1
+            else if(nums[mid]== 1){
+                //1 is already at its corect position
+                mid++;
+            }
+            else{
+                //move 2 to the right side
+                swap(nums[mid],nums[high]);
+                high--;
+            }
+        }       
     }
-};  
+};
