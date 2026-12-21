@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0160-intersection-of-two-linked-lists) |
@@ -623,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/1254-number-of-closed-islands) |
