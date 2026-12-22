@@ -5,15 +5,17 @@ public:
         int right = nums.size()-1;
 
         while(left<right){
-            int mid = left +(right - left)/2;
-        
-         if(nums[mid] > nums[right]){
-           left=mid+1;
-         }
-        else{
+            int mid = left +(right- left)/2;
+
+            //min right half me h
+            if(nums[mid] > nums[right]){
+                left = mid+1;
+            }
+           // min left half me h ya mid khud ek minimum h
+           else{
             right = mid;
+           }
         }
-    }
-        return nums[left];
+        return nums[left];       
     }
 };
