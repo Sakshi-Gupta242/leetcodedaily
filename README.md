@@ -319,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -770,6 +771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Sakshi-Gupta242/leetcodedaily/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
